@@ -44,10 +44,14 @@ window.SITE = {
     { title:"Dolphin DS84", year:"2027 Winter", role:"Associate Technical Director",
       venue:"Cahn Auditorium", discipline:"creative", status:"upcoming", image:"", link:"" },
 
-    { title:"Order of the Flies", year:"", role:"",
-      venue:"", discipline:"sm", status:"upcoming", image:"", link:"" },
+    { title:"Order of the Flies", year:"", role:"Technical Director",
+      venue:"", discipline:"creative", status:"upcoming", image:"", link:"",
+      blurb:"A live-interactive immersive theatre experience. Directed by Ghino Lee." },
 
     /* ---------------- Stage management + creative ---------------- */
+    { title:"The Hidden Treasure", year:"2026", role:"Stage Management Consultant",
+      venue:"EighthDay Theatre Company · Struble Theater", discipline:"sm", image:"", link:"" },
+
     { title:"Caucasian Chalk Circle", year:"2026", role:"Assistant Stage Manager",
       venue:"Wirtz Center", discipline:"sm", image:"", link:"" },
 
