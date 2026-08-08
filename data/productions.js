@@ -67,6 +67,76 @@ window.SITE = {
     { title:"Mayfly · 蜉蝣", year:"2024", role:"Lighting Designer",
       venue:"", discipline:"creative", image:"", featured:true, link:"" },
 
+    { title:"The Maids", year:"2024", role:"Scenic Designer",
+      venue:"Lois Chiles Theater", discipline:"creative", id:"the-maids",
+      image:"images/the-maids/hero.jpg",
+      project:{
+        eyebrow:"Deconstruction of the Power",
+        sub:"Jean Genet · scenic design · 1:30 model",
+        hero:"images/the-maids/hero.jpg",
+        heroAlt:"lit 1:30 model, mirrored panels under magenta and blue",
+        heroCap:"Final set under colour. Paper board, mirror sheet and fabric at 1:30.",
+        facts:[
+          ["Playwright","Jean Genet"],
+          ["Role","Scenic Designer"],
+          ["Scaled to","Lois Chiles Theater"],
+          ["Model scale","1:30"],
+          ["Materials","Paper board, mirror sheet, fabric"],
+          ["Year","Summer 2024"],
+          ["Photography & lighting","Alvin Wang"]
+        ],
+        statement:[
+          "A reinterpretation of Jean Genet's The Maids for the stage. In the play power is fluid; in reality it stays fixed. In the eyes of the mistress the two maids remain slaves and appendages, their nature unchanged. Murder becomes more than killing: it is the only way left for them to overturn the order above them and take back a self of their own.",
+          "Everything centres on the wardrobe. It is the focal point of the stage and the axis the narrative turns on, and it is also a psychological space for all three characters — the prison the maids live inside.",
+          "Rather than build the room naturalistically, the design uses geometric abstraction for both the architecture and the furniture. The open, structured surfaces let light pass through the set instead of stopping at it, which is what carries the atmosphere."
+        ],
+        blocks:[
+          { type:"trio", heading:"Three sets",
+            items:[
+              { src:"images/the-maids/set-1.jpg", title:"Set 1",
+                text:"A diagonal view into the room with bed, cloakroom and dressing table. Twelve-foot flats mark the boundary and stretch the vertical, while the rest of the furniture spreads downstage to open the space. Mirrors and layered flats build depth and mystery as Claire changes." },
+              { src:"images/the-maids/set-2.jpg", title:"Set 2",
+                text:"A new angle through grand door frames at the proscenium, as if looking into the suite. Entrances and exits become visible to the audience. A screen isolates the living room from where Claire prepares the poisoned tea, splitting the space in two." },
+              { src:"images/the-maids/set-3.jpg", title:"Set 3",
+                text:"The climax. Everything but the bed vanishes and the void around it forms a vacuum, sharpening the characters' madness during the role-play. When Claire dies the turntable lifts the bed, pushing the finale outside the room." }
+            ] },
+          { type:"pair", heading:"Research and drawing",
+            items:[
+              { src:"images/the-maids/moodboard.jpg", cap:"Mood board." },
+              { src:"images/the-maids/sketches.jpg", cap:"Plan of the room and design sketches, tracking the maid's path from bed to dressing table to mirrored hall." }
+            ] },
+          { type:"full", heading:"The model",
+            src:"images/the-maids/wide-truss.jpg",
+            cap:"The 1:30 model in the studio, dressed and rigged for photography." },
+          { type:"grid",
+            items:[
+              { src:"images/the-maids/model-front.jpg", cap:"Front elevation: arches and grid flats." },
+              { src:"images/the-maids/model-angle.jpg", cap:"Three-quarter view showing the platform break." },
+              { src:"images/the-maids/model-arches.jpg", cap:"Arch wall alone." },
+              { src:"images/the-maids/model-side.jpg", cap:"Side view: depth of the cloakroom." },
+              { src:"images/the-maids/plan-overhead.jpg", cap:"Overhead, close to the ground plan." },
+              { src:"images/the-maids/model-open.jpg", cap:"Opened out for the diagonal sightline." }
+            ] },
+          { type:"grid", heading:"Mirror and figures",
+            items:[
+              { src:"images/the-maids/mirror-dressed.jpg", cap:"Mirror sheet folded into faceted panels." },
+              { src:"images/the-maids/mirror-detail.jpg", cap:"Detail: reflections multiply the room." },
+              { src:"images/the-maids/model-figures.jpg", cap:"Scale figures set the sightlines." },
+              { src:"images/the-maids/model-final.jpg", cap:"Dressed model, unlit." }
+            ] },
+          { type:"grid", heading:"Lighting studies",
+            items:[
+              { src:"images/the-maids/lit-magenta.jpg", cap:"Magenta wash through the grid flats." },
+              { src:"images/the-maids/lit-violet.jpg", cap:"Low violet, single source." },
+              { src:"images/the-maids/lit-crimson.jpg", cap:"Crimson: the climax state." },
+              { src:"images/the-maids/lit-coral.jpg", cap:"Warm angle catching the mirror facets." }
+            ] },
+          { type:"full", heading:"Process",
+            src:"images/the-maids/process-build.jpg",
+            cap:"Lighting the model by hand on the bench." }
+        ]
+      } },
+
     { title:"Twelfth Night", year:"2024", role:"Lighting Design · Technical Direction",
       venue:"Northfield Mount Hermon", discipline:"creative", image:"", link:"" },
 

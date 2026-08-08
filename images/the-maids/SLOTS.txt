@@ -1,0 +1,39 @@
+The Maids — image slots
+=======================
+Replace any file below with your own, keep the SAME filename, and the
+page updates with no code change. JPG, long edge 2000-2600px, subject
+roughly centred.
+
+hero.jpg          Top of the page, full width. Currently the lit final set
+                  (magenta/blue, mirror panels).
+
+set-1.jpg         Three-set row. Each is the lit model photo stacked on the
+set-2.jpg         watercolour rendering. Captions are text in
+set-3.jpg         data/productions.js, not baked into the image.
+
+moodboard.jpg     Research pair.
+sketches.jpg      Plan of the room + design sketches.
+
+wide-truss.jpg    Full-width shot of the model in the studio.
+
+model-front.jpg   Six-up grid of the undressed model.
+model-angle.jpg
+model-arches.jpg
+model-side.jpg
+plan-overhead.jpg
+model-open.jpg
+
+mirror-dressed.jpg   Four-up: mirror and figures.
+mirror-detail.jpg
+model-figures.jpg
+model-final.jpg
+
+lit-magenta.jpg   Four-up: lighting studies.
+lit-violet.jpg
+lit-crimson.jpg
+lit-coral.jpg
+
+process-build.jpg Full-width process shot.
+
+To change a caption, edit that image's `cap:` line in data/productions.js.
+To drop an image, delete its { src:..., cap:... } entry from the same block.

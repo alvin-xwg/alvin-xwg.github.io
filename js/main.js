@@ -77,7 +77,7 @@
 
     host.innerHTML = (SITE.works || []).map(function (w) {
       var line = [w.role, w.venue].filter(Boolean).join(" · ");
-      var href = w.link ? w.link : (pages[w.discipline] || "");
+      var href = w.link ? w.link : (w.project && w.id ? "project.html?id=" + w.id : (pages[w.discipline] || ""));
       var chip = chips[w.discipline] ? '<span class="chip">' + chips[w.discipline] + "</span>" : "";
       var flag = w.status === "upcoming" ? '<span class="up">Upcoming</span>' : "";
       var tag = href ? "a" : "article";
@@ -209,6 +209,98 @@
     });
   })();
 
+  /* ---------- Project pages: project.html?id=slug ---------- */
+  (function () {
+    var host = $("#project"); if (!host) return;
+
+    var id = (location.search.match(/[?&]id=([^&]+)/) || [])[1];
+    id = id ? decodeURIComponent(id) : "";
+    var works = SITE.works || [];
+    var w = null, k;
+    for (k = 0; k < works.length; k++) { if (works[k].id === id) { w = works[k]; break; } }
+
+    if (!w || !w.project) {
+      host.innerHTML = '<section class="about"><div class="wrap"><h1>Not found</h1>'
+        + '<div class="body"><p>That project isn\u2019t here.</p>'
+        + '<p><a class="show-all" href="index.html">Back to home</a></p></div></div></section>';
+      document.title = "Not found — Alvin Wang";
+      return;
+    }
+
+    var p = w.project;
+    var pages = { sm: "stage-management.html", creative: "creative.html", cs: "cs.html" };
+    document.title = w.title + " — Alvin Wang";
+
+    function img(src, alt) {
+      return '<img src="' + esc(src) + '" alt="' + esc(alt || "") + '" loading="lazy" decoding="async">';
+    }
+    function cap(t) { return t ? '<p class="cap">' + esc(t) + "</p>" : ""; }
+
+    var html = '<section class="proj-head"><div class="wrap">'
+      + (p.eyebrow ? '<div class="proj-eyebrow">' + esc(p.eyebrow) + "</div>" : "")
+      + "<h1>" + esc(w.title) + "</h1>"
+      + (p.sub ? '<p class="proj-sub">' + esc(p.sub) + "</p>" : "")
+      + "</div></section>";
+
+    if (p.hero) {
+      html += '<section class="proj-hero"><div class="wrap">' + img(p.hero, w.title + " — " + (p.heroAlt || "production image"))
+        + cap(p.heroCap) + "</div></section>";
+    }
+
+    if (p.facts && p.facts.length) {
+      html += '<section><div class="wrap"><dl class="facts">'
+        + p.facts.map(function (f) {
+          return '<div class="fact"><dt>' + esc(f[0]) + "</dt><dd>" + esc(f[1]) + "</dd></div>";
+        }).join("")
+        + "</dl></div></section>";
+    }
+
+    if (p.statement && p.statement.length) {
+      html += '<section><div class="wrap"><div class="statement">'
+        + p.statement.map(function (t) { return "<p>" + esc(t) + "</p>"; }).join("")
+        + "</div></div></section>";
+    }
+
+    if (p.blocks && p.blocks.length) {
+      html += '<section class="blocks"><div class="wrap">' + p.blocks.map(function (b) {
+        var head = b.heading ? '<div class="blk-h">' + esc(b.heading) + "</div>" : "";
+        if (b.type === "full") {
+          return '<div class="blk rv">' + head + img(b.src, b.alt || b.cap) + cap(b.cap) + "</div>";
+        }
+        if (b.type === "pair" || b.type === "grid") {
+          var cls = b.type === "pair" ? "pair" : "gridimgs";
+          return '<div class="blk rv">' + head + '<div class="' + cls + '">'
+            + (b.items || []).map(function (it) {
+              return "<div>" + img(it.src, it.alt || it.cap) + cap(it.cap) + "</div>";
+            }).join("") + "</div></div>";
+        }
+        if (b.type === "trio") {
+          return '<div class="blk rv">' + head + '<div class="trio">'
+            + (b.items || []).map(function (it) {
+              return "<div>" + img(it.src, it.alt || it.title)
+                + (it.title ? '<div class="t-title">' + esc(it.title) + "</div>" : "")
+                + (it.text ? '<div class="t-text">' + esc(it.text) + "</div>" : "") + "</div>";
+            }).join("") + "</div></div>";
+        }
+        if (b.type === "note") {
+          return '<div class="blk rv"><div class="note">' + head
+            + (b.text || []).map(function (t) { return "<p>" + esc(t) + "</p>"; }).join("") + "</div></div>";
+        }
+        return "";
+      }).join("")
+      + '<div class="proj-nav"><a href="' + esc(pages[w.discipline] || "index.html") + '">&larr; All work</a>'
+      + '<a href="index.html">Home</a></div>'
+      + "</div></section>";
+    }
+
+    host.innerHTML = html;
+    $$("img", host).forEach(function (im) {
+      if (im.complete && im.naturalWidth) im.classList.add("ld");
+      else im.addEventListener("load", function () { im.classList.add("ld"); });
+    });
+    revealScan();
+  })();
+
   /* ---------- Sub-pages: render a discipline gallery from SITE.works ---------- */
   (function () {
     var grid = $("[data-discipline]"); if (!grid) return;
@@ -225,8 +317,9 @@
         : '<span class="guide">Drop photo · ' + esc(w.title) + "</span>";
       var tag = w.status === "upcoming" ? '<span class="tag">Upcoming</span>' : "";
       var blurb = w.blurb ? '<p class="blurb">' + esc(w.blurb) + "</p>" : "";
-      var t = w.link ? "a" : "article";
-      var href = w.link ? ' href="' + esc(w.link) + '"' : "";
+      var to = w.link ? w.link : (w.project && w.id ? "project.html?id=" + w.id : "");
+      var t = to ? "a" : "article";
+      var href = to ? ' href="' + esc(to) + '"' : "";
       return "<" + t + ' class="work-card rv"' + href + ">"
         + '<div class="thumb">' + thumb + tag + "</div>"
         + '<div class="meta"><h3>' + esc(w.title) + "</h3>"
