@@ -252,3 +252,13 @@ body.subpage .navlink:hover, body.subpage .navlink.active { color:var(--bronze);
   .facts { gap:22px 26px; }
 }
 @media (prefers-reduced-motion:reduce) { .proj-hero img, .blk img { opacity:1; transition:none; } }
+
+/* Project pages: downloadable paperwork */
+.files { list-style:none; border-top:1px solid var(--hair); max-width:640px; }
+.files li { border-bottom:1px solid var(--hair); }
+.files a { display:flex; align-items:baseline; justify-content:space-between; gap:20px; padding:17px 2px; transition:padding-left .35s var(--ease); }
+.files a:hover { padding-left:8px; }
+.f-name { font-family:var(--display); font-weight:500; font-size:17px; color:var(--ink); }
+.files a:hover .f-name { color:var(--bronze); }
+.f-meta { font-family:var(--mono); font-size:11px; letter-spacing:.14em; text-transform:uppercase; color:var(--stone-text); white-space:nowrap; }
+@media (prefers-reduced-motion:reduce) { .files a, .files a:hover { transition:none; padding-left:2px; } }

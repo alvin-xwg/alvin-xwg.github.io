@@ -53,7 +53,59 @@ window.SITE = {
       venue:"EighthDay Theatre Company · Struble Theater", discipline:"sm", image:"", link:"" },
 
     { title:"Caucasian Chalk Circle", year:"2026", role:"Assistant Stage Manager",
-      venue:"Wirtz Center", discipline:"sm", image:"", link:"" },
+      venue:"Wirtz Center", discipline:"sm", id:"chalk-circle",
+      image:"images/chalk-circle/hero.jpg",
+      project:{
+        eyebrow:"Wirtz Center · Winter 2026",
+        sub:"Bertolt Brecht, translated by Alistair Beaton · Directed by Kathryn Walsh",
+        hero:"images/chalk-circle/hero.jpg",
+        heroAlt:"the chalk circle scene, the company pulling at the child",
+        heroCap:"The chalk circle. Photo: TK.",
+        facts:[
+          ["Playwright","Bertolt Brecht"],
+          ["Translation","Alistair Beaton"],
+          ["Director","Kathryn Walsh"],
+          ["Role","Assistant Stage Manager"],
+          ["Production Stage Manager","AJ Dickerson"],
+          ["Venue","Josephine Louis Theater"],
+          ["Season","Winter 2026"],
+          ["Original music","Justin Cavazos"],
+          ["Scenic design","A Inn Doo"],
+          ["Lighting design","Rembrandt Pieplenbosch"],
+          ["Costume design","Mackenzie Mitchell"],
+          ["Puppet design","Liam Jeninga"]
+        ],
+        statement:[
+          "Assistant stage manager on Brecht's parable at the Josephine Louis Theater, directed by Kathryn Walsh. The show carried live original music, puppets, and a fly rail moving more than a dozen bars, run by a crew of eleven.",
+          "I built and ran the master run sheet: every preset, fly move, scene shift and crew assignment from call through post-show, written so any one of eleven people could pick it up and know exactly what they owned. I adapted the props tracking plot from Marilena Kolokotsa's template to follow each object through its entrances, exits and hand-offs, and maintained the entrance and exit sheet tracking every actor against page numbers."
+        ],
+        blocks:[
+          { type:"pair", heading:"In performance",
+            items:[
+              { src:"images/chalk-circle/lantern.jpg", cap:"Photo: TK." },
+              { src:"images/chalk-circle/elevated.jpg", cap:"Photo: TK." }
+            ] },
+          { type:"full", src:"images/chalk-circle/company-dance.jpg",
+            cap:"The full company. Photo: TK." },
+          { type:"pair", heading:"Master run sheet",
+            items:[
+              { src:"images/chalk-circle/run-1.jpg", cap:"Pre-show: generals, fly rail, stage right presets." },
+              { src:"images/chalk-circle/run-2.jpg", cap:"Running the show, cue by cue against crew assignments." }
+            ] },
+          { type:"pair", heading:"Props tracking plot",
+            items:[
+              { src:"images/chalk-circle/props-1.jpg", cap:"Presets by actor and character, with location and hand-off notes." },
+              { src:"images/chalk-circle/props-2.jpg", cap:"Tracking through the act: object, exit, entrance, where." }
+            ] },
+          { type:"files", heading:"Paperwork",
+            items:[
+              { label:"Master run sheet", href:"files/ccc-run-sheet.pdf", meta:"PDF · 12 pages" },
+              { label:"Props tracking plot", href:"files/ccc-props-tracking.pdf", meta:"PDF · 8 pages" }
+            ] },
+          { type:"full", heading:"Company", src:"images/chalk-circle/company.jpg",
+            cap:"Cast, crew and creative team. Photo: TK." }
+        ]
+      } },
 
     { title:"Footloose · Dolphin DS83", year:"2026", role:"Assistant Technical Director",
       venue:"The Dolphin Show", discipline:"creative", image:"", featured:true, link:"" },

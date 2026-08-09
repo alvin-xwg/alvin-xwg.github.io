@@ -282,6 +282,15 @@
                 + (it.text ? '<div class="t-text">' + esc(it.text) + "</div>" : "") + "</div>";
             }).join("") + "</div></div>";
         }
+        if (b.type === "files") {
+          return '<div class="blk rv">' + head + '<ul class="files">'
+            + (b.items || []).map(function (it) {
+              return '<li><a href="' + esc(it.href) + '" target="_blank" rel="noopener">'
+                + '<span class="f-name">' + esc(it.label) + "</span>"
+                + (it.meta ? '<span class="f-meta">' + esc(it.meta) + "</span>" : "")
+                + "</a></li>";
+            }).join("") + "</ul></div>";
+        }
         if (b.type === "note") {
           return '<div class="blk rv"><div class="note">' + head
             + (b.text || []).map(function (t) { return "<p>" + esc(t) + "</p>"; }).join("") + "</div></div>";
