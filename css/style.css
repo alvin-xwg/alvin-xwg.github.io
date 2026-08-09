@@ -269,3 +269,8 @@ body.subpage .navlink:hover, body.subpage .navlink.active { color:var(--bronze);
 .hscroll img { width:auto; max-width:none; height:clamp(300px,46vh,460px); display:block; }
 .hscroll:focus-visible { outline:2px solid var(--bronze); outline-offset:3px; }
 .scroll-hint::before { content:"↔  "; color:var(--bronze-text); }
+
+/* Project pages: production key art, sits above the title like a lockup */
+.proj-keyart { max-width:min(360px,58%); margin-bottom:clamp(26px,3vw,38px); }
+.proj-keyart img { width:100%; height:auto; display:block; }
+@media (max-width:600px) { .proj-keyart { max-width:min(300px,78%); } }

@@ -237,6 +237,7 @@
     function cap(t) { return t ? '<p class="cap">' + esc(t) + "</p>" : ""; }
 
     var html = '<section class="proj-head"><div class="wrap">'
+      + (p.keyart ? '<div class="proj-keyart">' + img(p.keyart, p.keyartAlt || (w.title + " key art")) + "</div>" : "")
       + (p.eyebrow ? '<div class="proj-eyebrow">' + esc(p.eyebrow) + "</div>" : "")
       + "<h1>" + esc(w.title) + "</h1>"
       + (p.sub ? '<p class="proj-sub">' + esc(p.sub) + "</p>" : "")

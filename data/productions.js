@@ -56,6 +56,8 @@ window.SITE = {
       venue:"Wirtz Center", discipline:"sm", id:"chalk-circle",
       image:"images/chalk-circle/hero.jpg",
       project:{
+        keyart:"images/chalk-circle/keyart.jpg",
+        keyartAlt:"The Caucasian Chalk Circle production artwork",
         eyebrow:"Wirtz Center · Winter 2026",
         sub:"Bertolt Brecht, translated by Alistair Beaton · Directed by Kathryn Walsh",
         hero:"images/chalk-circle/hero.jpg",
