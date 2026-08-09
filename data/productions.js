@@ -60,7 +60,7 @@ window.SITE = {
         sub:"Bertolt Brecht, translated by Alistair Beaton · Directed by Kathryn Walsh",
         hero:"images/chalk-circle/hero.jpg",
         heroAlt:"the chalk circle scene, the company pulling at the child",
-        heroCap:"The chalk circle. Photo: TK.",
+        heroCap:"The chalk circle. Photo: Jonathan Kirn / Wirtz Center.",
         facts:[
           ["Playwright","Bertolt Brecht"],
           ["Translation","Alistair Beaton"],
@@ -73,7 +73,8 @@ window.SITE = {
           ["Scenic design","A Inn Doo"],
           ["Lighting design","Rembrandt Pieplenbosch"],
           ["Costume design","Mackenzie Mitchell"],
-          ["Puppet design","Liam Jeninga"]
+          ["Puppet design","Liam Jeninga"],
+          ["Photography","Jonathan Kirn / Wirtz Center"]
         ],
         statement:[
           "Assistant stage manager on Brecht's parable at the Josephine Louis Theater, directed by Kathryn Walsh. The show carried live original music, puppets, and a fly rail moving more than a dozen bars, run by a crew of eleven.",
@@ -82,11 +83,11 @@ window.SITE = {
         blocks:[
           { type:"pair", heading:"In performance",
             items:[
-              { src:"images/chalk-circle/lantern.jpg", cap:"Photo: TK." },
-              { src:"images/chalk-circle/elevated.jpg", cap:"Photo: TK." }
+              { src:"images/chalk-circle/lantern.jpg", cap:"Photo: Jonathan Kirn / Wirtz Center." },
+              { src:"images/chalk-circle/elevated.jpg", cap:"Photo: Jonathan Kirn / Wirtz Center." }
             ] },
           { type:"full", src:"images/chalk-circle/company-dance.jpg",
-            cap:"The full company. Photo: TK." },
+            cap:"The full company. Photo: Jonathan Kirn / Wirtz Center." },
           { type:"pair", heading:"Master run sheet",
             items:[
               { src:"images/chalk-circle/run-1.jpg", cap:"Pre-show: generals, fly rail, stage right presets." },
@@ -97,13 +98,17 @@ window.SITE = {
               { src:"images/chalk-circle/props-1.jpg", cap:"Presets by actor and character, with location and hand-off notes." },
               { src:"images/chalk-circle/props-2.jpg", cap:"Tracking through the act: object, exit, entrance, where." }
             ] },
+          { type:"scroll", heading:"Entrance and exit sheet",
+            src:"images/chalk-circle/entrance-exit-full.jpg",
+            label:"Entrance and exit sheet, scroll sideways",
+            alt:"wide grid tracking every actor's entrances and exits against page numbers",
+            cap:"Every actor down the side, every page of the script across the top. Scroll to the end of Act Two." },
           { type:"files", heading:"Paperwork",
             items:[
-              { label:"Master run sheet", href:"files/ccc-run-sheet.pdf", meta:"PDF · 12 pages" },
-              { label:"Props tracking plot", href:"files/ccc-props-tracking.pdf", meta:"PDF · 8 pages" }
+              { label:"Entrance and exit sheet", href:"files/ccc-entrance-exit-sheet.xlsx", meta:"XLSX · 24 actors × 125 pages" }
             ] },
           { type:"full", heading:"Company", src:"images/chalk-circle/company.jpg",
-            cap:"Cast, crew and creative team. Photo: TK." }
+            cap:"Cast, crew and creative team. Photo: Jonathan Kirn / Wirtz Center." }
         ]
       } },
 

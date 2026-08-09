@@ -282,6 +282,12 @@
                 + (it.text ? '<div class="t-text">' + esc(it.text) + "</div>" : "") + "</div>";
             }).join("") + "</div></div>";
         }
+        if (b.type === "scroll") {
+          return '<div class="blk rv">' + head
+            + '<div class="hscroll" tabindex="0" role="group" aria-label="' + esc(b.label || "Scrollable document") + '">'
+            + img(b.src, b.alt || b.cap) + "</div>"
+            + '<p class="cap scroll-hint">' + esc(b.cap || "") + "</p></div>";
+        }
         if (b.type === "files") {
           return '<div class="blk rv">' + head + '<ul class="files">'
             + (b.items || []).map(function (it) {
